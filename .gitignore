@@ -1,0 +1,6 @@
+# never publish these
+token
+url
+accounts/
+*.bak
+*~
